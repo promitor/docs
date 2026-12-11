@@ -16,7 +16,7 @@ ID = "782ce071-f207-4e49-a062-0b4d43adc713"
 
   # Default build command.
   command = "mkdocs build"
-  environment = { PYTHON_VERSION = "3.8" }
+  environment = { PYTHON_VERSION = "3.12" }
 
   # Directory with the lambda functions to deploy to AWS.
   # functions = "project/functions/"
